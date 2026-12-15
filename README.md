@@ -1,3 +1,8 @@
+<a href="https://ashna-2021.github.io/">
+  <img src="portfolio-banner.svg" alt="Ashna George: animated banner, click to open my portfolio website" width="100%">
+</a>
+
+**[Visit my portfolio website →](https://ashna-2021.github.io/)**
 ## Hi, I'm Ashna George
 
 Master's student in **Electrical and Microsystems Engineering** at **OTH Regensburg**, with a B.Tech. in Electronics and Communication Engineering.
