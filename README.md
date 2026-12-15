@@ -2,7 +2,6 @@
 
 Master's student in **Electrical and Microsystems Engineering** at **OTH Regensburg**, with a B.Tech. in Electronics and Communication Engineering.
 I work where hardware meets software: from embedded C on STM32 microcontrollers and automotive CAN testing to designing a processor in Verilog.
-I'm currently looking for a **Master's thesis in processor design on FPGAs**.
 
 ### Projects
 
