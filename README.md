@@ -12,7 +12,7 @@ I work where hardware meets software: from embedded C on STM32 microcontrollers 
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**RV32-CAN-SoC**](https://github.com/Ashna-2021/RV32-CAN-SoC) | 5-stage pipelined RISC-V (RV32I) processor with a memory-mapped CAN CRC-15 accelerator. Runs GCC-compiled C, passes 41/41 applicable riscv-tests, CRC 7.3× faster than software. | Verilog · RISC-V · C · Icarus Verilog · GTKWave |
+| [**RV32-CAN-SoC**](https://github.com/Ashna-2021/RV32-CAN-SoC) · [live demo](https://ashna-2021.github.io/RV32-CAN-SoC/) | 5-stage pipelined RISC-V (RV32I) processor with a memory-mapped CAN CRC-15 accelerator. Runs GCC-compiled C, passes 41/41 applicable riscv-tests, CRC 7.3× faster than software. | Verilog · RISC-V · C · Icarus Verilog · GTKWave |
 | [**STM32 CAN Automotive Dashboard**](https://github.com/Ashna-2021/CAN-Automation-Dashboard) · [live demo](https://ashna-2021.github.io/CAN-Automation-Dashboard/) | Five STM32 nodes on a shared 250 kbps CAN bus with interrupt-driven firmware and real-time PyQt5 dashboards. | C · STM32 HAL · CAN · Python |
 | [**Visual Assist**](https://github.com/Ashna-2021/Visual-assist-main) · [live demo](https://ashna-2021.github.io/Visual-assist-main/) | Navigation aid that guides visually impaired people around obstacles by voice. | Python · Raspberry Pi · OpenCV · YOLO |
 | [**Hand Mobility Assessment Glove**](https://github.com/Ashna-2021/Hand-Mobility-Assessment-Glove) · [live demo](https://ashna-2021.github.io/Hand-Mobility-Assessment-Glove/) | Arduino glove that detects hand movement with an I²C IMU and raises alerts. | Arduino · MPU-6050 · I²C |
